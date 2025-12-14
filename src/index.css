@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Fraunces:wght@700&display=swap");
+
+
+@import "tailwindcss";
+
+
+@theme {
+
+  --color-primary: hsl(158, 36%, 37%);
+  --color-primary-dark: hsl(158, 42%, 18%);
+
+  --color-neutral-black: hsl(212, 21%, 14%);
+  --color-neutral-grey: hsl(228, 12%, 48%);
+  --color-neutral-cream: hsl(30, 38%, 92%);
+  --color-neutral-white: hsl(0, 0%, 100%);
+
+
+  --font-body: "Montserrat", sans-serif;
+  --font-heading: "Fraunces", serif;
+
+  
+  --text-body: 14px;
+
+
+  --breakpoint-mobile: 375px;
+  --breakpoint-desktop: 1440px;
+}
